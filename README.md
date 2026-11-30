@@ -46,10 +46,12 @@ Desarrollo aplicaciones web con React, Node.js y bases de datos SQL, y he realiz
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-**Desarrollo móvil**
+**Desarrollo móvil y videojuegos**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 **Bases de datos y nube**
 
@@ -66,6 +68,12 @@ Desarrollo aplicaciones web con React, Node.js y bases de datos SQL, y he realiz
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+
+**Análisis de datos y diseño**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 **Herramientas**
 
@@ -123,16 +131,6 @@ Sistema de gestión de nóminas con cálculo automatizado de sueldos y descuento
 - Google IA Summit for Education (2025)
 - III Summit TIC Norte 2025
 - Proyectos seleccionados para el concurso **ExpoWork**, representando a la sede Trujillo.
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fasanando28&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=es)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fasanando28&layout=compact&theme=tokyonight&hide_border=true&locale=es)
-
-</div>
 
 ## 🎯 Actualmente aprendiendo
 
